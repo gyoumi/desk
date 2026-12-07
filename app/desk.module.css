@@ -1,0 +1,18 @@
+.page {
+  --desk-display: var(--desk-font);
+  --desk-bg: #25282d;
+  --desk-fg: #eef0f3;
+  --desk-muted: #b4bbc4;
+  --desk-card: #32363c;
+  --desk-border: #d5d8de;
+  --desk-stage: #9ec0e6;
+  --bar-gap: 3px;
+  --bar-height: 2.5rem;
+  --bar-radius: 0;
+  --bar-track: #1b1e22;
+  --bar-muted: #b4bbc4;
+  --bar-done-bg: #4a5a6e;
+  --bar-done-fg: #eef0f3;
+  --bar-now-bg: #9ec0e6;
+  --bar-now-fg: #1b1e22;
+}

@@ -1,0 +1,13 @@
+services:
+  board:
+    image: node:22.16.0-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    ports:
+      - "127.0.0.1:3847:3847"
+    environment:
+      HOST: 0.0.0.0
+      PORT: "3847"
+      NEXT_TELEMETRY_DISABLED: "1"
+    command: ["bash", "-lc", "npm install && npx tsx server.ts"]

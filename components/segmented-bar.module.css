@@ -1,0 +1,29 @@
+.rail {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: var(--bar-gap, 3px);
+  margin-top: auto;
+}
+
+.cell {
+  min-height: var(--bar-height, 2.4rem);
+  display: grid;
+  place-items: center;
+  background: var(--bar-track, #1a1a1a);
+  color: var(--bar-muted, #888);
+  border-radius: var(--bar-radius, 0);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.complete {
+  background: var(--bar-done-bg, #444);
+  color: var(--bar-done-fg, #ddd);
+}
+
+.current {
+  background: var(--bar-now-bg, #fff);
+  color: var(--bar-now-fg, #111);
+  box-shadow: var(--bar-now-glow, none);
+}
